@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Shamiul Bishal - Software Engineer and Open Source Contributor">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" />
+      <stop offset="55%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#3fb950" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="85%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="15%" cy="90%" r="40%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#21262d" stroke-width="1" opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="298" rx="16" fill="url(#bg)" stroke="#30363d" stroke-width="2" />
+  <rect x="2" y="2" width="1196" height="296" rx="15" fill="url(#grid)" />
+  <rect x="2" y="2" width="1196" height="296" rx="15" fill="url(#glow1)" />
+  <rect x="2" y="2" width="1196" height="296" rx="15" fill="url(#glow2)" />
+
+  <!-- Top accent bar -->
+  <rect x="64" y="42" width="76" height="4" rx="2" fill="url(#accentLine)" />
+
+  <!-- Status badge -->
+  <rect x="64" y="58" width="356" height="28" rx="14" fill="#1f2937" stroke="#3b82f6" stroke-opacity="0.45" stroke-width="1" />
+  <circle cx="82" cy="72" r="4.5" fill="#3fb950" />
+  <text x="96" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8" fill="#93c5fd">OPEN-SOURCE SOFTWARE ENGINEER</text>
+
+  <!-- Main Heading -->
+  <text x="64" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8" fill="#f0f6fc">Shamiul Bishal</text>
+
+  <!-- Subtitle -->
+  <text x="64" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#8b949e">Software Engineer @ BoomDevs  ·  WordPress, WooCommerce &amp; WebAssembly PHP Contributor</text>
+
+  <!-- Tech & Ecosystem Chips -->
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#c9d1d9">
+    <rect x="64" y="216" width="212" height="36" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2" />
+    <text x="82" y="239">✓ 50+ Upstream PRs Merged</text>
+
+    <rect x="290" y="216" width="206" height="36" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2" />
+    <text x="308" y="239">WordPress Playground</text>
+
+    <rect x="510" y="216" width="194" height="36" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2" />
+    <text x="528" y="239">WooCommerce Stripe</text>
+
+    <rect x="718" y="216" width="236" height="36" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2" />
+    <text x="736" y="239">PHP · TypeScript · Testing</text>
+  </g>
+
+  <!-- Right side minimal code terminal card -->
+  <g transform="translate(985, 58)">
+    <rect x="0" y="0" width="155" height="184" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5" opacity="0.92" />
+    <circle cx="20" cy="20" r="4.5" fill="#f85149" />
+    <circle cx="35" cy="20" r="4.5" fill="#d29922" />
+    <circle cx="50" cy="20" r="4.5" fill="#3fb950" />
+    <line x1="14" y1="36" x2="141" y2="36" stroke="#30363d" stroke-width="1" />
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+      <text x="16" y="60" fill="#58a6ff">$ gh oss</text>
+      <text x="16" y="84" fill="#8b949e">org: WordPress</text>
+      <text x="16" y="104" fill="#8b949e">org: woocommerce</text>
+      <text x="16" y="128" fill="#3fb950">checks: passing</text>
+      <text x="16" y="148" fill="#3fb950">tests:  strict</text>
+      <text x="16" y="168" fill="#f0f6fc">since:  2020</text>
+    </g>
+  </g>
+</svg>

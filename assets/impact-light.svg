@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1184" height="164" viewBox="0 0 1184 164" role="img" aria-label="Open-Source Impact Summary">
+  <rect x="1" y="1" width="1182" height="162" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+  
+  <g transform="translate(24, 20)">
+    <rect x="0" y="0" width="272" height="124" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5" />
+    <rect x="20" y="20" width="36" height="4" rx="2" fill="#2563eb" />
+    <text x="20" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#0f172a">51+</text>
+    <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Upstream PRs Merged</text>
+    <text x="20" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Official WordPress &amp; Woo repos</text>
+  </g>
+  <g transform="translate(312, 20)">
+    <rect x="0" y="0" width="272" height="124" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5" />
+    <rect x="20" y="20" width="36" height="4" rx="2" fill="#16a34a" />
+    <text x="20" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#0f172a">10+</text>
+    <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Upstream Repositories</text>
+    <text x="20" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Core tools, plugins, themes &amp; docs</text>
+  </g>
+  <g transform="translate(600, 20)">
+    <rect x="0" y="0" width="272" height="124" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5" />
+    <rect x="20" y="20" width="36" height="4" rx="2" fill="#7c3aed" />
+    <text x="20" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#0f172a">2020</text>
+    <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">GitHub Member Since</text>
+    <text x="20" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">6+ years building for the web</text>
+  </g>
+  <g transform="translate(888, 20)">
+    <rect x="0" y="0" width="272" height="124" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5" />
+    <rect x="20" y="20" width="36" height="4" rx="2" fill="#d97706" />
+    <text x="20" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#0f172a">GPL / MIT</text>
+    <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Open-Source Focus</text>
+    <text x="20" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Reliability, static analysis &amp; tests</text>
+  </g>
+</svg>
