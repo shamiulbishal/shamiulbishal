@@ -11,7 +11,7 @@
 [![Merged Upstream PRs](https://img.shields.io/badge/Merged_Upstream_PRs-51%2B-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ashamiulbishal+-user%3Ashamiulbishal)
 [![Active Open PRs](https://img.shields.io/badge/Active_PRs-Live_Queue-0284c7?style=for-the-badge&logo=git&logoColor=white)](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Ashamiulbishal+-user%3Ashamiulbishal)
 [![Company](https://img.shields.io/badge/Engineer-BoomDevs-7c3aed?style=for-the-badge)](https://github.com/shamiulbishal)
-[![X (Twitter)](https://img.shields.io/badge/X-@shamiulbishal-0f172a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/shamiulbishal)
+[![X (Twitter)](https://img.shields.io/badge/Follow-@shamiulbishal-0f172a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/shamiulbishal)
 
 </div>
 

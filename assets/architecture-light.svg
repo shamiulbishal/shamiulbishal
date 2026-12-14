@@ -10,8 +10,8 @@
     <animate attributeName="opacity" values="0;1;1;0" dur="3.6s" repeatCount="indefinite" />
   </circle>
   <circle r="4.5" fill="#059669">
-    <animateMotion dur="3.6s" begin="1.8s" repeatCount="indefinite" path="M 278 72 L 922 72" />
-    <animate attributeName="opacity" values="0;1;1;0" dur="3.6s" begin="1.8s" repeatCount="indefinite" />
+    <animateMotion dur="3.6s" begin="-1.8s" repeatCount="indefinite" path="M 278 72 L 922 72" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="3.6s" begin="-1.8s" repeatCount="indefinite" />
   </circle>
 
   
