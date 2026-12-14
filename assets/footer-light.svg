@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84" role="img" aria-label="Animated Footer">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.25" />
+      <stop offset="50%" stop-color="#7c3aed" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.25" />
+      <animate attributeName="x1" values="0%;30%;0%" dur="7s" repeatCount="indefinite" />
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="1" y="1" width="1198" height="82" rx="14" />
+    </clipPath>
+  </defs>
+  <rect x="1" y="1" width="1198" height="82" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <g clip-path="url(#footClip)">
+    <path fill="url(#waveGrad)">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,56 C300,32 600,76 900,46 C1050,32 1150,52 1200,48 L1200,84 L0,84 Z;
+                M0,46 C300,74 600,30 900,60 C1050,70 1150,40 1200,54 L1200,84 L0,84 Z;
+                M0,56 C300,32 600,76 900,46 C1050,32 1150,52 1200,48 L1200,84 L0,84 Z" />
+    </path>
+    <circle cx="332" cy="36" r="4" fill="#059669">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="600" y="41" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#475569">
+      Crafted for clarity, reliability &amp; open-source collaboration · <tspan fill="#0f172a" font-weight="700">@shamiulbishal</tspan>
+    </text>
+  </g>
+</svg>

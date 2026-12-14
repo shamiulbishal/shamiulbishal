@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="144" viewBox="0 0 1200 144" role="img" aria-label="Animated Open-Source Engineering Workflow Pipeline">
+  <rect x="1" y="1" width="1198" height="142" rx="15" fill="#06090f" stroke="#30363d" stroke-width="1.5" />
+
+  <!-- Connector Rail -->
+  <path id="pipePath" d="M 278 72 L 922 72" fill="none" stroke="#30363d" stroke-width="2" stroke-dasharray="5 5" />
+
+  <!-- Animated Traveling Data Packets along Pipeline -->
+  <circle r="4.5" fill="#38bdf8">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M 278 72 L 922 72" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="3.6s" repeatCount="indefinite" />
+  </circle>
+  <circle r="4.5" fill="#10b981">
+    <animateMotion dur="3.6s" begin="1.8s" repeatCount="indefinite" path="M 278 72 L 922 72" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="3.6s" begin="1.8s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <g transform="translate(28, 24)">
+    <rect x="0" y="0" width="250" height="96" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+    <rect x="0" y="0" width="5" height="96" rx="2.5" fill="#38bdf8" />
+    <text x="20" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.7" fill="#38bdf8">01 · REPRODUCE</text>
+    <text x="20" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Root-Cause Isolation</text>
+    <text x="20" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">Trace exact failing code path</text>
+  </g>
+  <g transform="translate(326, 24)">
+    <rect x="0" y="0" width="250" height="96" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+    <rect x="0" y="0" width="5" height="96" rx="2.5" fill="#a855f7" />
+    <text x="20" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.7" fill="#a855f7">02 · GUARD</text>
+    <text x="20" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Failing Test First</text>
+    <text x="20" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">Prove defect before patching</text>
+  </g>
+  <g transform="translate(624, 24)">
+    <rect x="0" y="0" width="250" height="96" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+    <rect x="0" y="0" width="5" height="96" rx="2.5" fill="#f59e0b" />
+    <text x="20" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.7" fill="#f59e0b">03 · PATCH</text>
+    <text x="20" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Minimal Surgical Diff</text>
+    <text x="20" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">Preserve public hooks &amp; BC</text>
+  </g>
+  <g transform="translate(922, 24)">
+    <rect x="0" y="0" width="250" height="96" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+    <rect x="0" y="0" width="5" height="96" rx="2.5" fill="#10b981" />
+    <text x="20" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.7" fill="#10b981">04 · VERIFY</text>
+    <text x="20" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Linters &amp; CI Green</text>
+    <text x="20" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">PHPStan L8 · PHPUnit · E2E</text>
+  </g>
+</svg>
